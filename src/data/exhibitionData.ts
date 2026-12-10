@@ -56,9 +56,9 @@ export interface QuizQuestion {
 }
 
 export const HERO_IMAGE =
-  '/src/assets/images/hero_don_ca_tai_tu_1796906140841.jpg';
+  './src/assets/images/hero_don_ca_tai_tu_1796906140841.jpg';
 export const DA_CO_IMAGE =
-  '/src/assets/images/heritage_da_co_hoai_lang_1796906144394.jpg';
+  './src/assets/images/heritage_da_co_hoai_lang_1796906144394.jpg';
 
 export const CHAPTERS: ChapterMeta[] = [
   {
@@ -172,7 +172,7 @@ export const INSTRUMENTS: InstrumentExhibit[] = [
     technique: 'Gảy bằng miếng gảy (móng), nhấn phím sâu tạo độ ngân trầm ấm',
     description:
       'Với hộp đàn tròn như vầng trăng khuyết và cần đàn dài gắn phím cao, Đàn Kìm được ví như "linh hồn giữ khung" của dàn nhạc. Tiếng đàn đĩnh đạc, tròn trịa, vừa làm điểm tựa cho các nhạc cụ khác vừa phô diễn độ nhấn rung đặc trưng Nam Bộ.',
-    imagePath: '/src/assets/images/instrument_dan_kim_1796906141417.jpg',
+    imagePath: './src/assets/images/instrument_dan_kim_1796906141417.jpg',
     caption: 'Hình 02 — Đàn Kìm gỗ mun khảm xà cừ, trụ cột giữ lòng bản.',
     sampleNoteHz: 293.66, // D4 (Hò)
   },
@@ -187,7 +187,7 @@ export const INSTRUMENTS: InstrumentExhibit[] = [
     technique: 'Tay phải gảy bằng móng giả, tay trái nhấn rung và vuốt dây bên trái nhạn',
     description:
       'Âm sắc Đàn Tranh trong trẻo, lảnh lót nhưng vẫn rất ngọt ngào nhờ kỹ thuật rung nhấn của tay trái. Trong cuộc chơi tài tử, tiếng đàn tranh thường dệt nên những chùm hoa âm lấp lánh quanh giai điệu chính.',
-    imagePath: '/src/assets/images/instrument_dan_tranh_1796906140426.jpg',
+    imagePath: './src/assets/images/instrument_dan_tranh_1796906140426.jpg',
     caption: 'Hình 03 — Đàn Tranh 16 dây với hàng nhạn đàn xếp bậc thang.',
     sampleNoteHz: 440.0, // A4 (Xê)
   },
@@ -202,7 +202,7 @@ export const INSTRUMENTS: InstrumentExhibit[] = [
     technique: 'Chạm nhẹ tạo âm bội kết hợp uốn cần đàn để thay đổi cao độ mượt mà',
     description:
       'Chỉ với một dây đàn duy nhất nhưng Đàn Bầu có thể ngân vang đầy đủ mọi âm sắc như tiếng lòng tự sự. Đặc biệt ở các hơi Oán và Nam Ai, tiếng đàn bầu gợi nỗi niềm man mác của người dân sông nước.',
-    imagePath: '/src/assets/images/instrument_dan_bau_1796906140718.jpg',
+    imagePath: './src/assets/images/instrument_dan_bau_1796906140718.jpg',
     caption: 'Hình 04 — Đàn Bầu (Độc huyền cầm) với cần tre và quả bầu cộng hưởng.',
     sampleNoteHz: 392.0, // G4 (Xang)
   },
@@ -218,7 +218,7 @@ export const INSTRUMENTS: InstrumentExhibit[] = [
     description:
       'Là sáng tạo thiên tài của nghệ nhân Nam Bộ đầu thế kỷ XX khi Việt hóa cây đàn Tây Ban Cầm. Nhờ khoét lõm mặt cần đàn, người chơi có thể nhấn dây sâu như Đàn Kìm, tạo ra thanh âm trầm hùng và giàu cảm xúc cho Đờn ca tài tử lẫn Cải lương.',
     imagePath:
-      '/src/assets/images/instrument_guitar_phim_lom_1796906141084.jpg',
+      './src/assets/images/instrument_guitar_phim_lom_1796906141084.jpg',
     caption: 'Hình 05 — Ghi-ta phím lõm với cần đàn khoét hõm đặc trưng.',
     sampleNoteHz: 329.63, // E4 (Xự)
   },
